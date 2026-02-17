@@ -1,0 +1,13 @@
+.container{
+  border: 2px solid green;
+  width: 20rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.element{
+  border: 1px solid black;
+  padding: 1rem;
+  text-align: center;
+}
