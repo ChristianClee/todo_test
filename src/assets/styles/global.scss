@@ -10,3 +10,40 @@ html{
 body{
   // background-color: red;
 }
+
+.iconFormMini{
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 1px solid black;
+}
+.iconFormMiddle{
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid black;
+}
+
+h1,h2,h3,h4,h5{
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+button{
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+h5{
+  font-weight: bolder;
+  padding: 3px 6px;
+  border-radius: 0.5rem;
+}
+
+.btn_triger_style{
+  border: 2px solid green;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.5rem;
+  background-color: greenyellow;
+}

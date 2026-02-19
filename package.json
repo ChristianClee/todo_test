@@ -9,9 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@types/react-beautiful-dnd": "^13.1.8",
+    "@hello-pangea/dnd": "^18.0.1",
     "react": "^19.2.0",
-    "react-beautiful-dnd": "^13.1.1",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.13.0"
   },
