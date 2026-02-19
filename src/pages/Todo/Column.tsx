@@ -17,7 +17,6 @@ export function Column({column, tasks}:IProps){
         droppableId={column.id}
       >
         {(provided, snapshot) => {
-          console.log('snapshot.isDraggingOver',snapshot.isDraggingOver)
           return (
             <div 
               className={`${style.taskList} ${snapshot.isDraggingOver? style.dragginOver: ''}`}

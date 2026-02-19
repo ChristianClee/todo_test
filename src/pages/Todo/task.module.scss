@@ -67,10 +67,16 @@ $padding_top: 2.5rem;
 }
 
 .contentText{
+  width: 100%;
+  resize: none;
+  field-sizing: content;
+  display: block;
   text-align: center;
   font-size: 1.1rem;
   letter-spacing: 1px;
+  padding: 0.5rem;
 }
+
 .showTextBtnContainer{
   text-align: right
 }
