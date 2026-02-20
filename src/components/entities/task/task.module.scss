@@ -2,16 +2,22 @@ $padding_top: 2.5rem;
 
 
 .container{
+  margin-bottom: 1rem;
+}
+
+
+
+.innerContainer{
   position: relative;
   border: 2px solid rgb(2, 184, 129);
-  border-radius: 0.5rem;
   padding: $padding_top 0.5rem 0.5rem 0.5rem;
-  margin-bottom: 1rem;
   background-color: rgb(227, 247, 248);
+  border-radius: 0.5rem;
 }
 .dragging {
-  background-color: rgb(197, 248, 250);
+  background-color: rgb(249, 250, 197);
 }
+
 .manageIconContainer {
   display: flex;
   gap: 0.5rem;
@@ -27,14 +33,8 @@ $padding_top: 2.5rem;
 }
 
 
-.progressToDo{
-  background-color: rgb(174, 226, 250);
-  color: rgb(10, 39, 204);
-}
-.progressInProc{
-  background-color: rgb(241, 226, 176);
-  color: rgb(170, 117, 2);
-}
+
+
 
 .progressContainer{
   position: absolute;
@@ -46,16 +46,7 @@ $padding_top: 2.5rem;
   top: 0.5rem ;
   left: 0.5rem;
 }
-.order{
-  background-color: rgb(138, 230, 235);
-  width: 1.5rem;
-  height: 1.5rem;
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-}
+
 
 .textContainer{
   border: 1px solid red;
@@ -90,4 +81,17 @@ $padding_top: 2.5rem;
   height: 1.5rem;
   background-color: rgb(208, 231, 163);
   border: 1px solid green;
+}
+
+.one{
+  position: relative;
+}
+.sss{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(139, 0, 0, 0.774);
 }

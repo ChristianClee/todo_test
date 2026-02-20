@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import { Todo } from '@/pages/Todo/Todo'
-import { Settings } from '@/pages/Settings/Settings';
+import { Todo } from '@/components/pages/Todo/Todo'
+import { Settings } from '@/components/pages/Settings/Settings';
 import style from './style.module.scss';
 // import reactLogo from './assets/react.svg'
 // import viteLogo from '/vite.svg'
