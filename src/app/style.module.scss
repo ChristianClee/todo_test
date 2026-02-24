@@ -1,0 +1,8 @@
+
+@use '@/assets/styles/variables.scss' as style;
+.main{
+  position: relative;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+}

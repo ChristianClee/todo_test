@@ -1,8 +1,10 @@
+@use '@/assets/styles/variables.scss' as style;
 .one{
-  background-color: rgb(138, 230, 235);
+  background-color: style.$background_form_gap;
+  border: 2px solid style.$background_form;
   width: 1.5rem;
   height: 1.5rem;
-  color: white;
+  color: style.$background_form;
   display: flex;
   align-items: center;
   justify-content: center;

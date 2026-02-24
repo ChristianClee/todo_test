@@ -1,0 +1,37 @@
+@use '@/assets/styles/variables.scss' as style;
+.container{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.containerToDo{
+  position: relative;
+  z-index: 2;
+}
+.decore{
+  position: absolute;
+  z-index: 1;
+  width: 50rem;
+  height: 50rem;
+  top: 25%;
+  left: 25%;
+  transform: translateX(-50%) translateY(-50%);
+  animation: moveIcon 50s infinite linear;
+  display: none;
+}
+
+@keyframes moveIcon{
+  0%{
+    transform: translateX(-50%) translateY(-50%) rotate(0deg);
+  }
+  100%{
+    transform: translateX(-50%) translateY(-50%) rotate(360deg);
+  }
+}
+
+@media(min-width:500px){
+  .decore{
+    display: block;
+  }
+}

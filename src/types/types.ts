@@ -1,18 +1,19 @@
-export enum E_category  {
-  WORK = 'work',
-  HOME = 'home',
-  EDUCATION = 'education',
-  FUN = 'fun'
+export enum E_data_user {
+  DRAGELEM = 'dragelem'
 }
+
+export enum E_localStorage {
+  TASKSSTORE = 'tasksstore'
+}
+
 export enum E_progress  {
   TODO = 'to do',
-  INPORGRESS = 'in progress',
+  INPORGRESS = 'progress',
 }
 
 export interface I_Task {
   id: string;
   content: string;
-  category: E_category;
   progress: E_progress;
 }
 export interface I_Column {

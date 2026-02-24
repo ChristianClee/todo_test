@@ -1,25 +1,22 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import { Todo } from '@/components/pages/Todo/Todo'
+import { TodoPage } from '@/components/pages/ToDo/Todo'
 import { Settings } from '@/components/pages/Settings/Settings';
 import style from './style.module.scss';
-// import reactLogo from './assets/react.svg'
-// import viteLogo from '/vite.svg'
-// import "@/assets/styles/global.scss"
+// import { initLocalStorage } from '@/app/localStoreage/initStorage';
 
 
 function App() {
-  // const [count, setCount] = useState(0)
+
 
   return (
     <>
       <header>
 
       </header>
-      <main>
+      <main className={style.main}>
         <Routes>
-          <Route path="/" element={<Todo />} />
-          <Route path="/about" element={<Settings />} />
+          <Route path="/" element={<TodoPage />} />
         </Routes>
       </main>
       <footer>

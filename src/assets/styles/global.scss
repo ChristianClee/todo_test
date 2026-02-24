@@ -1,75 +1,119 @@
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html{
-  font-size: 16px;
-}
-
-body{
-  // background-color: red;
-}
-
-.iconFormMini{
-  width: 1.5rem;
-  height: 1.5rem;
-  border: 1px solid black;
-}
-.iconFormMiddle{
-  width: 2rem;
-  height: 2rem;
-  border: 1px solid black;
-}
-
-h1,h2,h3,h4,h5{
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-button{
-  background-color: transparent;
-  border: none;
-  cursor: pointer;
-}
+@use './variables.scss' as style;
 
 
+
+
+textarea{
+  &:focus{
+    border: none;
+    outline: none;
+  }
+}
 
 h5{
   font-weight: bolder;
-  padding: 3px 6px;
-  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+h6{
+  font-weight: bolder;
+  padding: 0.1rem 0.3rem;
+  font-size: 1rem;
+}
+
+.paddingStyle{
+  padding: 1rem;
+}
+.marginStyle{
+  margin: 1rem;
 }
 
 
+%btn_size {
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  min-width: 5rem;
+}
+$btn_triger_style_color: rgb(159, 237, 24);
 .btn_triger_style{
-  border: 2px solid green;
-  padding: 0.3rem 0.5rem;
-  border-radius: 0.5rem;
-  background-color: greenyellow;
+  @extend %btn_size;
+  border: 1px solid $btn_triger_style_color;
+  background-color: rgb(81, 91, 66);
+  color: $btn_triger_style_color;
+    &:hover{
+    background-color: rgb(111, 124, 91);
+  }
 }
+$btn_delete_style_color: rgb(207, 21, 21);
 .btn_delete_style{
-  border: 2px solid rgb(216, 41, 41);
-  padding: 0.3rem 0.5rem;
-  border-radius: 0.5rem;
-  background-color: rgb(224, 154, 154);
+  @extend %btn_size;
+  border: 1px solid $btn_delete_style_color;
+  background-color: rgb(66, 42, 42);
+  color: $btn_delete_style_color;
+    &:hover{
+    background-color: rgb(112, 72, 72);
+  }
 }
-.btn_save_style{
-  border: 2px solid rgb(41, 73, 216);
-  padding: 0.3rem 0.5rem;
-  border-radius: 0.5rem;
-  background-color: rgb(171, 188, 245);
-}
-.btn_restart_style{
-  border: 2px solid rgb(83, 134, 1);
-  padding: 0.3rem 0.5rem;
-  border-radius: 0.5rem;
-  background-color: rgb(179, 243, 143);
-}
+$btn_close_style:rgb(23, 195, 225);
 .btn_close_style{
-  border: 2px solid rgb(1, 133, 143);
-  padding: 0.3rem 0.5rem;
+  @extend %btn_size;
+  border: 1px solid $btn_close_style;
+  background-color: rgb(77, 84, 107);
+  color:$btn_close_style;
+  &:hover{
+    background-color: rgb(105, 114, 146);
+  }
+}
+
+$btn_save_style: rgb(255, 238, 0);
+.btn_save_style{
+  @extend %btn_size;
+  border: 1px solid $btn_save_style;
+  background-color: rgb(93, 94, 54);
+  color: $btn_save_style;
+  &:hover{
+    background-color: rgb(136, 138, 81);
+  }
+}
+
+.btn_filter_chois_style{
+  @extend %btn_size;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 255, 255);
+  color: style.$background_form;
+
+}
+.btn_filter_style{
+  @extend %btn_size;
+  background-color: rgb(95, 95, 95);
+  border: 1px solid rgb(255, 255, 255);
+  color: white;
+  &:hover{
+    background-color: rgb(132, 132, 132);
+  }
+}
+.blockStyle{
+  padding: 1rem;
+  background: style.$background_form;
   border-radius: 0.5rem;
-  background-color: rgb(142, 205, 247);
+}
+.scrollBar{
+  &::-webkit-scrollbar {
+      width: 8px;
+      height: 10px; 
+  }
+  &::-webkit-scrollbar-track {
+      background: style.$background_form_gap;
+      border-top-right-radius : 0.5rem;
+      border-bottom-right-radius :  0.5rem;
+  }
+  &::-webkit-scrollbar-thumb {
+      background: style.$background_form;
+      border: 1px solid rgb(174, 174, 174);
+  }
+}
+
+@media(min-width:500px){
+  html{
+    font-size: 16px;
+  }
 }

@@ -19,9 +19,9 @@ export const Hightlight_1 = memo(
         styleOwn = ''
     }
     return(
-      <h5 className={ style[styleOwn] }>
+      <h6 className={ style[styleOwn] }>
         {word}
-      </h5>
+      </h6>
     )
   }
 ) 

@@ -1,0 +1,28 @@
+.container{
+
+  width: 27.5rem;
+  max-height: 100vh;
+  & >:not(:first-child){
+    margin-top: 0.5rem;
+  }
+}
+.taskBlock{
+    position: relative;
+  
+}
+.taskAria{
+  overflow: auto;
+  border-radius: 0.5rem;
+  height: 30rem;
+}
+.filterAria{
+  
+}
+
+.emptyList{
+  height: 30rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 5px;
+}

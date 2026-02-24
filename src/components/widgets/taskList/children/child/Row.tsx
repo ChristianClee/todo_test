@@ -1,6 +1,6 @@
 import { Draggable } from '@hello-pangea/dnd';
 import style from './style.module.scss'
-import { Task } from '@/components/entities/task/Task';
+import { Task } from '@/components/widgets/task/Task';
 import type { I_Task } from '@/types/types';
 import type { DraggableStateSnapshot, DraggableProvided } from '@hello-pangea/dnd';
 

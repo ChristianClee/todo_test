@@ -10,15 +10,12 @@ import type { DraggableStateSnapshot, DraggableProvided } from '@hello-pangea/dn
 
 interface IProp {
   initData: I_Data
-  // children: (task: I_Task, index: number, provided: DraggableProvided, snapshot: DraggableStateSnapshot) => React.ReactNode
+  setNewOrder: (arg: I_Data) => void 
   children: (...arg: any[]) => any
 }
 
-export function GrappingList({ initData, children }: IProp) {
-  const [initialData, setInitialData] = useState<I_Data>(initData)
-  function onDragStart_style(){
-    document.body.style.color = 'orange'
-  }
+export function GrappingList({ initData, setNewOrder, children }: IProp) {
+
   function onDragEnd_style(){
     document.body.style.color = 'inherit'
   }
@@ -30,7 +27,7 @@ export function GrappingList({ initData, children }: IProp) {
       && destination.index === source.index;
     if(isSameDrop) return;
 
-    const column = initialData.columns[source.droppableId];
+    const column = initData.columns[source.droppableId];
     const newTaskIds = Array.from(column.taskIds);
     newTaskIds.splice(source.index, 1)
     newTaskIds.splice(destination.index, 0, draggableId);
@@ -39,23 +36,24 @@ export function GrappingList({ initData, children }: IProp) {
       taskIds: newTaskIds,
     };
     const newState = {
-      ...initialData,
+      ...initData,
       columns: {
-        ...initialData.columns,
+        ...initData.columns,
         [newColumn.id]: newColumn,
       }
     }
-    setInitialData(newState)
+    setNewOrder(newState)
+    // setInitialData(newState)
   }
   return (
   <DragDropContext
-    onDragStart={() => onDragStart_style()}
+    // onDragStart={() => onDragStart_style()}
     onDragEnd={(result:DropResult) => { onDragEnd(result), onDragEnd_style() }}
   >
     {
-      initialData.columnOrder.map(columnId => {
-        const column = initialData.columns[columnId];
-        const tasks = column.taskIds.map(taskId => initialData.tasks[taskId])
+      initData.columnOrder.map(columnId => {
+        const column = initData.columns[columnId];
+        const tasks = column.taskIds.map(taskId => initData.tasks[taskId])
         return (
           <Column key={column.id} column={column} tasks={tasks}>
             { children }

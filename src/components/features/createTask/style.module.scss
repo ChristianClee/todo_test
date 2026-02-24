@@ -1,0 +1,32 @@
+@use '@/assets/styles/variables.scss' as style;
+.container{
+  position: relative;
+  overflow: hidden;
+}
+.contentText{
+  border: 2px solid style.$background_form;
+  border-radius: 0.5rem;
+  background: style.$background_form_gap;
+  width: 100%;
+  resize: none;
+  field-sizing: content;
+  display: block;
+  // text-align: center;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  padding: 0.5rem 6rem 0.5rem 0.5rem;
+  max-height: 7rem;
+
+
+}
+.containerBtn{
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%) translateX(110%);
+  transition: transform 500ms;
+  &.show{
+    transform: translateY(-50%) translateX(-10%)
+  }
+}
+

@@ -1,8 +1,13 @@
+@use '@/assets/styles/variables.scss' as style;
 .style_1{
-  background-color: rgb(241, 226, 176);
-  color: rgb(170, 117, 2);
+  background-color: rgb(104, 124, 99);
+  border: 2px solid style.$background_form;
+  color: style.$background_form;
+  border-radius: 0.5rem;
 }
 .style_2{
-  background-color: rgb(174, 226, 250);
-  color: rgb(10, 39, 204);
+  background-color: rgb(255, 247, 0);
+  border: 2px solid style.$background_form;
+  color: style.$background_form;
+  border-radius: 0.5rem;
 }
